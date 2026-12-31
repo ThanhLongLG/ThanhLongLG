@@ -14,9 +14,11 @@ Ho Chi Minh City · Open to Fresher roles
 
 ---
 
-Recent IT graduate in Ho Chi Minh City, focused on **Python and Flask**. I learn by building one step at a time: design first, code second, then test before moving on.
+IT graduate based in Ho Chi Minh City, focused on **Python and Flask**.
+I learn by building projects step by step, from design to code to testing.
 
-My goal is to become a **full-stack developer** who also **builds automated systems**. I'm looking for a fresher role on a team where I can keep learning and grow in that direction.
+My goal is to become a **full-stack developer** who also builds **automated systems**.
+I'm looking for a fresher role where I can contribute, learn, and grow.
 
 ## Main project: [LGSTORE](https://github.com/ThanhLongLG/LGSTORE)
 
