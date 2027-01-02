@@ -22,13 +22,14 @@ I'm looking for a fresher role where I can contribute, learn, and grow.
 
 ## Main project: [KHO.CTRL](https://github.com/ThanhLongLG/kho-ctrl)
 
-A warehouse management system built with Flask and PostgreSQL. I wrote the scope, use cases, class diagram and ERD before the code, then built it module by module.
+A warehouse management system built with Flask and PostgreSQL. I wrote the scope, use cases, class diagram and ERD before starting the warehouse modules, then built them one by one.
 
-- **30 business rules**, each with its own code so it can be traced from the docs to the code
-- **28 merged pull requests**, using feature branches and Conventional Commits
-- **180+ test functions** running on PostgreSQL, including tests for concurrent approvals
-- **Row locking** on orders and stock vouchers, so concurrent approvals don't corrupt stock
-- **Reports and dashboard** with real data: stock levels, low-stock alerts, stock movements and orders
+- **Safe concurrent approvals:** stock changes in one transaction with row locks, so it never goes below zero. Tested with parallel requests
+- **Rules enforced in the database too:** 28 CHECK constraints, plus a partial unique index that allows only one approved export voucher per sales order
+- **25 business rules** in phase 1, each with its own code so it can be traced from the docs to the code
+- **199 test functions (433 test cases)** running on PostgreSQL, including checks against N+1 queries
+- **CI with GitHub Actions:** migrations and tests run on every pull request, with 33 merged so far
+- **Security:** scrypt password hashing with a pepper, CSRF protection, Content Security Policy and role-based access
 
 **Status:** phase 1 (MVP) is complete, covering accounts, products, suppliers, orders, stock vouchers, reports and the dashboard. Next is phase 2: an API for an online store.
 
