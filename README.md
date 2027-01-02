@@ -15,6 +15,7 @@ Ho Chi Minh City · Open to Fresher roles
 ---
 
 IT graduate based in Ho Chi Minh City, focused on **Python and Flask**.
+I'm not tied to one language: AI helps me pick up new technologies quickly, and I've also built projects with C# and ASP.NET Core.
 I learn by building projects step by step, from design to code to testing.
 
 My goal is to become a **full-stack developer** who also builds **automated systems**.
