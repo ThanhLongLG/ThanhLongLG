@@ -2,7 +2,7 @@
 
 # Hi, I'm Tran Thanh Long 👋
 
-### Python Backend Developer | Flask | PostgreSQL
+### Python full-stack Developer | Flask | PostgreSQL
 
 Ho Chi Minh City · Open to Fresher roles
 
