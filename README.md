@@ -20,7 +20,7 @@ I learn by building projects step by step, from design to code to testing.
 My goal is to become a **full-stack developer** who also builds **automated systems**.
 I'm looking for a fresher role where I can contribute, learn, and grow.
 
-## Main project: [LGSTORE](https://github.com/ThanhLongLG/LGSTORE)
+## Main project: [KHO.CTRL](https://github.com/ThanhLongLG/kho-ctrl)
 
 A warehouse management system built with Flask and PostgreSQL. I wrote the scope, use cases, class diagram and ERD before the code, then built it module by module.
 
