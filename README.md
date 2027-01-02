@@ -59,7 +59,7 @@ A warehouse management system built with Flask and PostgreSQL. I wrote the scope
 
 - **Algorithms:** 90 [LeetCode](https://leetcode.com/u/longdfasdfasdf/) problems solved without AI, and I practise every day. Python Gold Badge on [HackerRank](https://www.hackerrank.com/profile/ttlong24092le4).
 - **Competitions:** ranked 243 in Code Tour 2026, took part in IT Got Talent.
-- **English:** I have a foundation in English and want to work in an English-speaking environment to keep improving. Finished a 5-month TOEIC course, exam planned for March 2027.
+- **English:** I have a foundation in English and want to work in an English-speaking environment to keep improving. Finished a 5-month TOEIC course, exam planned for April 2027.
 
 ## Experience and education
 
